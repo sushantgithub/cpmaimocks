@@ -339,6 +339,12 @@ model Question {
   explanationD    String?        @db.Text
   explanationE    String?        @db.Text
   explanationF    String?        @db.Text
+  /// Structured enhanced explanation shown in the Android Original/Enhanced/Compare views.
+  correctExplanation String? @db.Text
+  scenarioBreakdown  String? @db.Text
+  realWorldExample   String? @db.Text
+  examRule           String? @db.Text
+  incorrectExplanations Json @default("[]")
   certificationId String
   categoryId      String?
   topicId         String?
